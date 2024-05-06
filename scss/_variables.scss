@@ -1,0 +1,34 @@
+//FONTS
+$font-fira: "Fira Code";
+$font-default: calc(15px + 0.390625vw);
+$font-h1: calc(2rem + 0.390625vw);
+
+//COLORS
+$navy: #001524;
+$patina: #15616d;
+$mint: #19b699;
+$lime: #95d939;
+$pink: #d94675;
+$orange: #d97932;
+$purple: #630ac1;
+$blue: #08b3c0;
+$text-light: #c8dee0;
+$text-dark: $navy;
+
+$rainbow: linear-gradient(
+	150deg,
+	$purple 0%,
+	$pink 17.17%,
+	$orange 34.67%,
+	$lime 51.67%,
+	$mint 68.67%,
+	$blue 85.17%,
+	$purple 100%
+);
+
+//RESPONSIVE PADDING
+$padding-xs: calc(0.025em + 1.5625vw);
+$padding-default: calc(8px + 1.5625vw);
+
+//SIZES
+$header-size: 25px;

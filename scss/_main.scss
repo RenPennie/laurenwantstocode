@@ -1,0 +1,20 @@
+@import "_variables.scss";
+@import "_base.scss";
+@import "_typography.scss";
+@import "../scss/pages/pagesExport.scss";
+
+//STYLES THAT COULD BE APPLIED ANYWHERE
+//Link "line" goes rainbow on hover
+.rainbow-link {
+	background-image: $rainbow;
+	background-size: 0% 3px;
+	background-repeat: no-repeat;
+	background-position: left 1.5em;
+	padding-block: 0.25em;
+
+	transition: background-size 500ms;
+
+	&:hover .rainbow-link:focus {
+		background-size: 100% 3px;
+	}
+}

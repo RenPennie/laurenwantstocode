@@ -1,0 +1,183 @@
+:root {
+	font-family: $font-fira, monospace;
+	font-optical-sizing: auto;
+	font-size: $font-default;
+	max-width: 844px;
+	background-color: #001524;
+	accent-color: $mint;
+}
+
+a {
+	color: $text-light;
+	text-decoration: none;
+	&:hover {
+		text-decoration: underline;
+	}
+	&:visited {
+		color: $text-light;
+	}
+	&:active {
+		color: lime;
+	}
+}
+
+p {
+	font-size: 0.8rem;
+}
+
+.hidden {
+	display: none;
+}
+
+//POSITIONING
+.container {
+	padding: 0 $padding-default 0 $padding-default;
+}
+
+.row {
+	padding: calc($padding-default/2) 0 calc($padding-default/2) 0;
+}
+
+.wrapper {
+	margin: 0 auto 0 auto;
+}
+
+//GLOBAL ELEMENTS
+
+.header,
+.footer,
+.content {
+	&__spacer {
+		max-width: 844px;
+		display: flex;
+		justify-content: space-between;
+		margin: 0 auto 0 auto;
+	}
+}
+.header {
+	&__content {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-between;
+		align-items: baseline;
+	}
+
+	&__spacer {
+		align-items: baseline;
+	}
+}
+
+.footer {
+	position: fixed;
+	left: 0;
+	bottom: 0;
+	width: calc(100% - calc($padding-default * 2));
+	max-width: 100%;
+	color: white;
+	text-align: center;
+	background-color: $patina;
+
+	&__spacer {
+		align-items: center;
+	}
+
+	&__logo {
+		height: 18px;
+		padding: 0.5em 0 0.5em 0;
+	}
+
+	&__text {
+		font-size: 0.8rem;
+		font-weight: 300;
+	}
+}
+
+.content__spacer {
+	width: 100vw;
+	flex-direction: column;
+	gap: 2em;
+}
+
+.button {
+	background-color: $patina;
+	border: 0;
+	padding: $padding-xs;
+	border-radius: 16px;
+	text-decoration: none;
+
+	&:hover {
+		background: $mint;
+		color: $text-dark;
+	}
+}
+
+.nav_rainbow {
+	position: fixed;
+	left: 0;
+	top: 0;
+	width: calc(100% - calc($padding-default * 2));
+	max-width: 100vw;
+	color: white;
+	text-align: center;
+	background: $rainbow;
+	height: fit-content;
+}
+
+.nav {
+	width: 100%;
+	max-width: 100%;
+	padding-inline-start: 0;
+	display: flex;
+	flex-direction: row;
+	align-items: baseline;
+	justify-content: space-around;
+	//outline: 1px solid fuchsia;
+	margin: 0;
+	padding-top: $padding-default;
+
+	li {
+		list-style: none;
+		padding: 0.5em 0.75em 0.25em 0.75em;
+		margin-left: 1em;
+		border-radius: 12px 12px 0 0;
+		transition: background 0.5s, color 0.5s;
+		a {
+			font-size: 1rem;
+			font-weight: 400;
+			color: $text-dark;
+		}
+	}
+
+	li.active {
+		view-transition-name: activeNavTab;
+		background: $navy;
+		a {
+			color: $text-light;
+			font-weight: 300;
+		}
+	}
+}
+// Progressive improvement to animate nav tab transitions
+::view-transition-group(activeNavTab) {
+	::view-transition(activeNavTab) {
+		animation-duration: 0.5s;
+	}
+}
+
+.cards {
+	.card {
+		max-width: 295px;
+		padding-block: $padding-default;
+
+		&__image {
+			height: 300px;
+			background-color: white;
+		}
+		&__text {
+			padding-top: $padding-default;
+		}
+		&__description {
+			font-size: 0.5rem;
+		}
+	}
+}

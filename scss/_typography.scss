@@ -1,0 +1,30 @@
+body {
+	font-weight: 300;
+	font-style: normal;
+	color: $text-light;
+}
+
+h1 {
+	font-size: $font-h1;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	margin: 0;
+}
+
+p {
+	margin: 0;
+	padding: 0;
+}
+
+.rainbow-text {
+	background: $rainbow;
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
