@@ -30,5 +30,7 @@ $rainbow: linear-gradient(
 $padding-xs: calc(0.025em + 1.5625vw);
 $padding-default: calc(8px + 1.5625vw);
 
-//SIZES
-$header-size: 25px;
+//RESPONSIVE MARGINS
+$margin-default: calc(0.1em + 1.5625vw);
+$margin-sm: calc(0.075em + 1.5625vw);
+$margin-xs: calc(0.025em + 1.5625vw);

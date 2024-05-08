@@ -4,17 +4,33 @@
 @import "../scss/pages/pagesExport.scss";
 
 //STYLES THAT COULD BE APPLIED ANYWHERE
+.hidden {
+	display: none;
+}
+
+.page-headline {
+	margin-top: 1em;
+}
+
+.content__spacer {
+	height: 82svh;
+}
+
+.hide-font {
+	color: transparent;
+}
 //Link "line" goes rainbow on hover
 .rainbow-link {
 	background-image: $rainbow;
-	background-size: 0% 3px;
+	background-size: 0% 1px;
 	background-repeat: no-repeat;
 	background-position: left 1.5em;
-	padding-block: 0.25em;
-
+	padding-block: 0.15em;
 	transition: background-size 500ms;
 
-	&:hover .rainbow-link:focus {
-		background-size: 100% 3px;
+	&:hover,
+	&:focus {
+		background-size: 100% 1px;
+		text-decoration: none;
 	}
 }

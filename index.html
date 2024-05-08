@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 	<head>
 		<meta
 			name="view-transitions"
@@ -34,46 +34,38 @@
 		/>
 		<title>LRaney Portfolio</title>
 	</head>
-	<header
-		class="nav_rainbow container"
-		id="header"
-	>
-		<div class="header__spacer">
-			<span style="color: transparent">Lauren Wants to Code</span>
-			<nav>
-				<ul class="nav">
-					<li>
-						<a href="/pages/design.html">design</a>
-					</li>
-					<li>
-						<a href="/pages/develop.html">develop</a>
-					</li>
-					<li class="hidden">
-						<a href="/pages/document.html">document</a>
-					</li>
-					<li
-						class="active"
-						aria-current="page"
-					>
-						<a href="index.html">info</a>
-					</li>
-				</ul>
+	<body>
+		<div class="header_background"></div>
+		<header class="page-header">
+			<span class="hide-font">Lauren Wants to Code</span>
+			<nav class="nav-grid-container">
+				<span>
+					<a href="/pages/design.html">design</a>
+				</span>
+				<span>
+					<a href="/pages/develop.html">develop</a>
+				</span>
+
+				<span
+					class="active"
+					aria-current="page"
+				>
+					<a href="index.html">info</a>
+				</span>
 			</nav>
-		</div>
-	</header>
-	<body class="info">
-		<div
-			class="container"
-			id="firstElement"
+		</header>
+		<section
+			class="page-content"
+			id="content"
 		>
 			<div class="content__spacer">
-				<div class="row">
-					<h1>Lauren Wants to Code</h1>
+				<div>
+					<h1 class="page-headline">Lauren Wants to Code</h1>
 					<p>Site under construction. Check back soon for more samples!</p>
 				</div>
 
 				<!-- BIG BUTTONS -->
-				<div class="row">
+				<div class="button-row">
 					<a
 						class="button"
 						target="_blank"
@@ -94,16 +86,18 @@
 					>
 				</div>
 			</div>
-		</div>
-		<script src="/scripts/main.js"></script>
-	</body>
-	<footer class="footer container">
-		<div class="footer__spacer">
-			<span class="footer__text">lauren raney 2024</span>
+		</section>
+		<footer
+			class="page-footer"
+			id="footer"
+		>
+			<span class="footer__text">lauren raney &copy;2024</span>
 			<img
 				src="assets/images/renpennie_logo.svg"
 				class="footer__logo"
 			/>
-		</div>
-	</footer>
+		</footer>
+		<div class="footer_background"></div>
+		<script src="scripts/main.js"></script>
+	</body>
 </html>

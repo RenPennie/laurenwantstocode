@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 	<head>
 		<meta
 			name="view-transitions"
@@ -13,7 +13,7 @@
 		<link
 			rel="icon"
 			type="image/x-icon"
-			href="../assets/images/favicon.ico"
+			href="/assets/images/favicon.ico"
 		/>
 		<link
 			rel="stylesheet"
@@ -34,57 +34,82 @@
 		/>
 		<title>LRaney Portfolio</title>
 	</head>
-	<header
-		class="nav_rainbow container"
-		id="header"
-	>
-		<div class="header__spacer">
+	<body>
+		<div class="header_background"></div>
+		<header class="page-header">
 			<span>Lauren Wants to Code</span>
-			<nav>
-				<ul class="nav">
-					<li
-						class="active"
-						aria-current="page"
-					>
-						<a href="../pages/design.html">design</a>
-					</li>
-					<li>
-						<a href="../pages/develop.html">develop</a>
-					</li>
-					<li class="hidden">
-						<a href="../pages/document.html">document</a>
-					</li>
-					<li>
-						<a href="/index.html">info</a>
-					</li>
-				</ul>
+			<nav class="nav-grid-container">
+				<span
+					class="active"
+					aria-current="page"
+				>
+					<a href="/pages/design.html">design</a>
+				</span>
+				<span>
+					<a href="/pages/develop.html">develop</a>
+				</span>
+				<span>
+					<a href="/index.html">info</a>
+				</span>
 			</nav>
-		</div>
-	</header>
-	<body class="info">
-		<div
-			class="container"
-			id="firstElement"
+		</header>
+		<section
+			class="page-content"
+			id="content"
 		>
-			<div class="content__spacer">
-				<div class="row">
+			<div class="page-content__subgrid">
+				<div class="page-headline">
 					<h1>Design Projects</h1>
-					<p>A selection of projects created with Figma, Procreate and the Adobe Creative Suite</p>
+					<p>
+						A selection of projects created with Figma, Procreate <br />
+						and the Adobe Creative Suite
+					</p>
 				</div>
-				<div class="row">
-					<p>Coming Soon!</p>
+				<div class="project__card-container">
+					<a href="/pages/projects/develop/roundraven.html">
+						<div class="project__card">
+							<div class="project__card-image"></div>
+
+							<h2>Round Raven</h2>
+							<p>A friendly storytelling system</p>
+						</div>
+					</a>
+					<a href="/pages/projects/develop/roundraven.html">
+						<div class="project__card">
+							<div class="project__card-image"></div>
+							<!-- <img
+							src="/assets/images/roundraven_logo.svg"
+							alt="Round Raven Logo"
+						/> -->
+							<h2>Round Raven</h2>
+							<p>A friendly storytelling system</p>
+						</div>
+					</a>
+					<a href="/pages/projects/develop/roundraven.html">
+						<div class="project__card">
+							<div class="project__card-image"></div>
+							<!-- <img
+							src="/assets/images/roundraven_logo.svg"
+							alt="Round Raven Logo"
+						/> -->
+							<h2>Round Raven</h2>
+							<p>A friendly storytelling system</p>
+						</div>
+					</a>
 				</div>
 			</div>
-		</div>
-		<script src="../scripts/main.js"></script>
-	</body>
-	<footer class="footer container">
-		<div class="footer__spacer">
-			<span class="footer__text">lauren raney 2024</span>
+		</section>
+		<footer
+			class="page-footer"
+			id="footer"
+		>
+			<span class="footer__text">lauren raney &copy;2024</span>
 			<img
 				src="/assets/images/renpennie_logo.svg"
 				class="footer__logo"
 			/>
-		</div>
-	</footer>
+		</footer>
+		<div class="footer_background"></div>
+		<script src="scripts/main.js"></script>
+	</body>
 </html>

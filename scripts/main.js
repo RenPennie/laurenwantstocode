@@ -1,8 +1,12 @@
 // SET firstElement PADDING BASED ON HEADER HEIGHT
-let element = document.getElementById("header");
-
-let computedHeight = window.getComputedStyle(element).height;
-console.log(computedHeight);
-computedHeight = parseInt(computedHeight);
-console.log(computedHeight);
-document.getElementById("firstElement").style.paddingTop = computedHeight * 1.5 + "px";
+// let element = document.getElementById("footer");
+// let contentEl = document.getElementById("content");
+// let computedHeight1 = window.getComputedStyle(element).height;
+// let computedHeight2 = window.getComputedStyle(contentEl).height;
+// console.log(computedHeight1);
+// console.log(computedHeight2);
+// computedHeight1 = parseInt(computedHeight1);
+// computedHeight2 = parseInt(computedHeight2);
+// console.log(computedHeight1);
+// console.log(computedHeight2);
+// document.getElementById("content").style.height = computedHeight1 - computedHeight2 + "px";
