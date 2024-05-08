@@ -12,7 +12,13 @@
 }
 
 .project-image {
-	outline: 2px solid fuchsia;
-	height: 200px;
-	width: 100%;
+	max-width: 600px;
+}
+
+.project-image-wrapper {
+	margin-bottom: $margin-default;
+	h3 {
+		font-size: 0.85em;
+		font-weight: 300;
+	}
 }

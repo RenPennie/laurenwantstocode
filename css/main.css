@@ -254,6 +254,18 @@ h1 {
   font-size: 0.75rem;
 }
 
+.project-image {
+  max-width: 600px;
+}
+
+.project-image-wrapper {
+  margin-bottom: calc(0.1em + 1.5625vw);
+}
+.project-image-wrapper h3 {
+  font-size: 0.85em;
+  font-weight: 300;
+}
+
 .hidden {
   display: none;
 }
