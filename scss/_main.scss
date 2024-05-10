@@ -13,9 +13,14 @@
 }
 
 .page-section-title {
-	h2 {
-		font-weight: 300;
-		font-style: italic;
+	font-weight: 300;
+	font-style: italic;
+}
+
+.page-2column {
+	display: flex;
+	img {
+		margin-left: 3em;
 	}
 }
 
@@ -58,4 +63,8 @@
 	width: 100%;
 	background: $rainbow;
 	margin: 1.75em 0 1em 0;
+}
+
+.bold-text {
+	font-weight: 600;
 }
