@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 	<head>
 		<meta
 			name="view-transitions"
@@ -13,7 +13,7 @@
 		<link
 			rel="icon"
 			type="image/x-icon"
-			href="../assets/images/favicon.ico"
+			href="/assets/images/favicon.ico"
 		/>
 		<link
 			rel="stylesheet"
@@ -34,78 +34,146 @@
 		/>
 		<title>LRaney Portfolio</title>
 	</head>
-	<header
-		class="nav_rainbow container"
-		id="header"
-	>
-		<div class="header__spacer">
-			<span><a href="/index.html">Lauren Wants to Code</a></span>
-			<nav>
-				<ul class="nav">
-					<li
+	<div class="grid-wrapper">
+		<body class="project__dicegame">
+			<div class="header_background"></div>
+			<header class="page-header">
+				<span><a href="/index.html">Lauren Wants to Code</a></span>
+				<nav class="nav-grid-container">
+					<span>
+						<a href="/pages/design.html">design</a>
+					</span>
+					<span
 						class="active"
 						aria-current="page"
 					>
-						<a href="../pages/design.html">design</a>
-					</li>
-					<li>
-						<a href="../pages/develop.html">develop</a>
-					</li>
-					<li class="hidden">
-						<a href="../pages/document.html">document</a>
-					</li>
-					<li>
+						<a href="/pages/develop.html">develop</a>
+					</span>
+
+					<span>
 						<a href="/index.html">info</a>
-					</li>
-				</ul>
-			</nav>
-		</div>
-	</header>
-	<body class="info page-grid-container">
-		<section class="page-content">
-			<div>
-				<div>
-					<h1>Development Projects</h1>
-					<p>A selection of projects created with HTML, CSS, and Javascript</p>
-				</div>
-				<div class="row project-grid-container">
-					<div class="project-sidebar">
-						<div class="project-details">
-							<h2>Project</h2>
-							<div>
-								<h3>Lessons Learned</h3>
-								<p>Basics of HTML, CSS and JavaScript</p>
+					</span>
+				</nav>
+			</header>
+			<section
+				class="page-content"
+				id="content"
+			>
+				<div class="page-content__subgrid">
+					<div class="project-grid-container">
+						<div class="project-sidebar">
+							<div class="project-details">
+								<h2>
+									Round Raven <br />
+									Writing Desk
+								</h2>
+								<div>
+									<h3>Lessons Learned</h3>
+									<p>Basics of HTML, CSS and JavaScript</p>
+								</div>
+								<div>
+									<h3>Tech Stack</h3>
+									<p>HTML5, CSS3, JavaScript</p>
+								</div>
+								<div>
+									<h3>Source</h3>
+									<p>OBU CIS3623 Web Development</p>
+								</div>
 							</div>
-							<div>
-								<h3>Tech Stack</h3>
-								<p>HTML5, CSS3, JavaScript</p>
+							<div class="project-links">
+								<h2>View other projects</h2>
+								<ul class="project-link">
+									<li>
+										<a
+											href="../../projects/develop/dicegame.html"
+											class="rainbow-link"
+											>Dice Game</a
+										>
+									</li>
+									<li><a class="rainbow-link">Age Counter</a></li>
+								</ul>
 							</div>
-							<div>
-								<h3>Source</h3>
-								<p>OBU CIS3623 - Web Development</p>
-							</div>
-							<ul>
-								<li><a>link to site or code</a></li>
-								<li><a>link to design</a></li>
-							</ul>
 						</div>
-						<div class="project-links">
-							<h4>View other projects</h4>
-							<a>project links</a>
+						<div class="project-main">
+							<div class="project-image-wrapper">
+								<h3>Landing page:</h3>
+								<img
+									src="/assets/images/round-raven/01_splash.JPG"
+									class="project-image"
+								/>
+							</div>
+							<div class="project-image-wrapper">
+								<h3>Sign-up modal:</h3>
+								<img
+									src="/assets/images/round-raven/02_signupmodal.JPG"
+									class="project-image"
+								/>
+							</div>
+							<div class="project-image-wrapper">
+								<h3>Sign-in modal:</h3>
+								<img
+									src="/assets/images/round-raven/03_signinmodal.JPG"
+									class="project-image"
+								/>
+							</div>
+							<div class="project-image-wrapper">
+								<h3>Group code generator:</h3>
+								<img
+									src="/assets/images/round-raven/04_groupcoderandom.JPG"
+									class="project-image"
+								/>
+							</div>
+							<div class="project-image-wrapper">
+								<h3>Join a group:</h3>
+								<img
+									src="/assets/images/round-raven/05_groupmodal.JPG"
+									class="project-image"
+								/>
+							</div>
+							<div class="project-image-wrapper">
+								<h3>Randomly generate first line:</h3>
+								<img
+									src="/assets/images/round-raven/06_firstlinerandom.JPG"
+									class="project-image"
+								/>
+							</div>
+							<div class="project-image-wrapper">
+								<h3>First line:</h3>
+								<img
+									src="/assets/images/round-raven/07_firstline.JPG"
+									class="project-image"
+								/>
+							</div>
+							<div class="project-image-wrapper">
+								<h3>Desk:</h3>
+								<img
+									src="/assets/images/round-raven/08_desk.JPG"
+									class="project-image"
+								/>
+							</div>
+							<div class="project-image-wrapper">
+								<h3>New Story Entry:</h3>
+								<img
+									src="/assets/images/round-raven/09_newpost.JPG"
+									class="project-image"
+								/>
+							</div>
 						</div>
 					</div>
 				</div>
-			</div>
-		</section>
-		<script src="../../../scripts/main.js"></script>
-	</body>
-	<footer class="footer container">
-		<div class="footer__spacer">
-			<span class="footer__text">lauren raney 2024</span>
-			<img
-				src="/assets/images/renpennie_logo.svg"
-				class="footer__logo"
-			/>
-		</div>
-	</footer>
+			</section>
+			<footer
+				class="page-footer"
+				id="footer"
+			>
+				<span class="footer__text">lauren raney &copy;2024</span>
+				<img
+					src="/assets/images/renpennie_logo.svg"
+					class="footer__logo"
+				/>
+			</footer>
+			<div class="footer_background"></div>
+			<script src="scripts/main.js"></script>
+		</body>
+	</div>
 </html>

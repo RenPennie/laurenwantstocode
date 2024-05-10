@@ -12,8 +12,11 @@
 	margin-top: 1em;
 }
 
-.content__spacer {
-	height: 82svh;
+.page-section-title {
+	h2 {
+		font-weight: 300;
+		font-style: italic;
+	}
 }
 
 .hide-font {
@@ -33,4 +36,26 @@
 		background-size: 100% 1px;
 		text-decoration: none;
 	}
+}
+
+.rainbow-link-h2 {
+	background-image: $rainbow;
+	background-size: 0% 1px;
+	background-repeat: no-repeat;
+	background-position: left 1.5rem;
+
+	transition: background-size 500ms;
+
+	&:hover,
+	&:focus {
+		background-size: 100% 1px;
+		text-decoration: none;
+	}
+}
+
+.rainbow-breaker {
+	height: 2px;
+	width: 100%;
+	background: $rainbow;
+	margin: 1.75em 0 1em 0;
 }

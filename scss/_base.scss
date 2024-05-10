@@ -11,11 +11,6 @@ body {
 	margin: 0;
 	padding: 0;
 	display: grid;
-	grid-template-areas:
-		"left1 left2 header header right1 right2"
-		"left1 left2 content content right1 right2"
-		"left1 left2 footer footer right1 right2";
-	align-content: space-between;
 
 	header,
 	footer,
@@ -24,6 +19,18 @@ body {
 			padding-inline: $padding-default;
 		}
 	}
+}
+
+.grid-wrapper {
+	display: grid;
+	grid-template-rows: auto minmax(100svh, 1fr) auto;
+	min-height: 100vh;
+	grid-template-areas:
+		"left1 left2 header header right1 right2"
+		"left1 left2 content content right1 right2"
+		"left1 left2 footer footer right1 right2";
+	align-content: space-between;
+	grid-template-rows: auto 1fr auto;
 }
 
 a {
@@ -36,9 +43,6 @@ a {
 	&:focus {
 		color: $mint;
 		text-decoration: underline;
-	}
-	&:visited {
-		color: $text-light;
 	}
 	&:active {
 		color: $mint;
@@ -65,12 +69,18 @@ ul {
 	grid-template-columns: 1fr 1fr;
 	align-items: end;
 	align-self: start;
+
+	a {
+		color: $text-light;
+	}
+
+	a:hover {
+		color: $text-dark;
+	}
 }
 
 .page-content {
-	display: flex;
-	flex-direction: column;
-	gap: 2em;
+	max-width: 844px;
 
 	grid-area: content;
 
@@ -92,6 +102,9 @@ ul {
 	align-items: end;
 	grid-template-columns: repeat(3, fit-content(50px));
 	padding-top: $padding-default;
+	a:hover {
+		color: $text-dark;
+	}
 
 	span {
 		list-style: none;
@@ -99,11 +112,26 @@ ul {
 		margin-left: 1em;
 		border-radius: 12px 12px 0 0;
 		transition: background 0.5s, color 0.5s;
+
+		@media screen and (max-width: 768px) {
+			a {
+				color: $text-dark;
+			}
+		}
 	}
 
 	span.active {
 		view-transition-name: activeNavTab;
 		background: $navy;
+		color: $text-light;
+		a:hover {
+			color: $mint;
+		}
+		@media screen and (max-width: 768px) {
+			a {
+				color: $text-light;
+			}
+		}
 	}
 }
 // Progressive improvement to animate nav tab transitions
@@ -122,11 +150,6 @@ ul {
 		grid-template-columns: 50% 50%;
 		margin-block: $margin-default;
 	}
-
-	&__card-image {
-		height: 250px;
-		background-color: white;
-	}
 }
 //PROJECT PAGE
 .project-grid-container {
@@ -136,6 +159,35 @@ ul {
 	grid-template-rows: 1fr auto;
 	grid-template-areas: "header header" "sidebar main";
 	gap: 1em;
+}
+
+.project-professional-grid {
+	grid-column-start: 1;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	grid-template-rows: auto;
+	column-gap: 1em;
+
+	&__title,
+	&__site {
+		grid-column: 1 / 5;
+		h2 {
+			font-size: 1.25rem;
+			font-weight: 300;
+			margin-bottom: 0.5em;
+		}
+		a {
+			font-size: 0.5rem;
+		}
+	}
+
+	&__image {
+		width: 100%;
+	}
+
+	.rainbow-breaker {
+		grid-column: 1 / 5;
+	}
 }
 
 .project-header {
