@@ -164,6 +164,10 @@ ul {
 		margin-block: $margin-default;
 		align-items: start;
 	}
+
+	&__card {
+		max-width: 65ch;
+	}
 }
 //PROJECT PAGE
 .project-grid-container {

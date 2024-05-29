@@ -305,6 +305,10 @@ h1 {
   -webkit-text-fill-color: transparent;
 }
 
+.project-main {
+  margin-left: 3em;
+}
+
 .project-list-link {
   font-size: 0.65rem;
   margin-top: calc(0.1em + 1.5625vw);
@@ -317,7 +321,8 @@ h1 {
   font-size: 0.75rem;
 }
 
-.project-image {
+.project-image,
+.project-video {
   width: 100%;
   max-width: 600px;
 }
@@ -328,6 +333,11 @@ h1 {
 .project-image-wrapper h3 {
   font-size: 0.85em;
   font-weight: 300;
+}
+
+.mobile-mock {
+  width: 100%;
+  max-width: 250px;
 }
 
 .hidden {

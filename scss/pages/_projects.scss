@@ -1,3 +1,7 @@
+.project-main {
+	margin-left: 3em;
+}
+
 .project-list-link {
 	font-size: 0.65rem;
 	margin-top: $margin-default;
@@ -11,7 +15,8 @@
 	}
 }
 
-.project-image {
+.project-image,
+.project-video {
 	width: 100%;
 	max-width: 600px;
 }
@@ -22,4 +27,9 @@
 		font-size: 0.85em;
 		font-weight: 300;
 	}
+}
+
+.mobile-mock {
+	width: 100%;
+	max-width: 250px;
 }
