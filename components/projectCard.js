@@ -1,6 +1,6 @@
 "use strict";
 
-class Card extends HTMLElement {
+class Project extends HTMLElement {
 	constructor() {
 		super();
 
@@ -81,4 +81,4 @@ class Card extends HTMLElement {
 }
 
 // Define the new element
-customElements.define("component-card", Card);
+customElements.define("component-card", Project);

@@ -10,3 +10,13 @@
 // console.log(computedHeight1);
 // console.log(computedHeight2);
 // document.getElementById("content").style.height = computedHeight1 - computedHeight2 + "px";
+
+let time = document.getElementById("datetime");
+let options = { timeZone: "America/Chicago", timeStyle: "short" };
+
+setInterval(() => {
+	let now = new Date();
+	time.innerHTML = now.toLocaleString("en-us", options);
+}, 1000);
+
+// Insert date and time into HTML

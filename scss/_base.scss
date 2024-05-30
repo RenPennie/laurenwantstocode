@@ -86,6 +86,7 @@ ul {
 
 	&__subgrid {
 		display: grid;
+		margin-block-end: 2em;
 	}
 }
 
@@ -172,6 +173,7 @@ ul {
 }
 
 //PROJECT PAGE
+.info-grid-container,
 .project-grid-container {
 	grid-column-start: 1;
 	display: grid;
@@ -218,6 +220,7 @@ ul {
 	grid-area: header;
 }
 
+.info-sidebar,
 .project-sidebar {
 	grid-area: sidebar;
 	h2 {
@@ -235,6 +238,7 @@ ul {
 	}
 }
 
+.info-main,
 .project-main {
 	grid-area: main;
 }

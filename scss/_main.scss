@@ -18,10 +18,9 @@
 }
 
 .page-2column {
-	display: flex;
-	img {
-		margin-left: 3em;
-	}
+	display: grid;
+	grid-template-columns: 1fr 70%;
+	grid-gap: 2em;
 }
 
 .hide-font {
