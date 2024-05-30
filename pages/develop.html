@@ -69,43 +69,30 @@
 							<p>Created for clients or employers</p>
 						</div>
 						<div class="project__card-container">
-							<a href="/pages/projects/develop/deprojects.html#betterhealth">
-								<div class="project__card">
-									<img
-										class="project__card-image"
-										src="/assets/images/cards/card_img_takeda.jpg"
-									/>
-									<h2>Better Health in Action</h2>
-								</div>
-							</a>
-							<a href="/pages/projects/develop/deprojects.html#futurelabplus">
-								<div class="project__card">
-									<img
-										class="project__card-image"
-										src="/assets/images/cards/card_img_futurelab.jpg"
-										alt="Screenshot of a digital dice game"
-									/>
-									<h2>Future Lab Plus</h2>
-								</div>
-							</a>
-							<a href="/pages/projects/develop/deprojects.html#youngscientist">
-								<div class="project__card">
-									<img
-										class="project__card-image"
-										src="/assets/images/cards/card_img_3m.jpg"
-									/>
-									<h2>Young Scientist Lab</h2>
-								</div>
-							</a>
-							<a href="/pages/projects/develop/deprojects.html#pathway">
-								<div class="project__card">
-									<img
-										class="project__card-image"
-										src="/assets/images/cards/card_img_pathway.jpg"
-									/>
-									<h2>Pathway to Financial Success</h2>
-								</div>
-							</a>
+							<component-card
+								data-title="Better Health in Action"
+								data-href="/pages/projects/develop/deprojects.html#betterhealth"
+								data-image="/assets/images/cards/card_img_takeda.jpg"
+								data-alt="Screenshot the Better Health in Action website"
+							></component-card>
+							<component-card
+								data-title="Future Lab Plus"
+								data-href="/pages/projects/develop/deprojects.html#futurelabplus"
+								data-image="/assets/images/cards/card_img_futurelab.jpg"
+								data-alt="Screenshot the Future Lab Plus website"
+							></component-card>
+							<component-card
+								data-title="Young Scientist Lab"
+								data-href="/pages/projects/develop/deprojects.html#youngscientist"
+								data-image="/assets/images/cards/card_img_3m.jpg"
+								data-alt="Screenshot the Young Scientist Lab website"
+							></component-card>
+							<component-card
+								data-title="Pathway to Financial Success"
+								data-href="/pages/projects/develop/deprojects.html#pathway"
+								data-image="/assets/images/cards/card_img_pathway.jpg"
+								data-alt="Screenshot the Pathway to Financial Success website"
+							></component-card>
 						</div>
 					</section>
 					<section>
@@ -115,17 +102,13 @@
 							<p>The products of random inspiration</p>
 						</div>
 						<div class="project__card-container">
-							<a href="/pages/projects/develop/laurenlosthercat.html">
-								<div class="project__card">
-									<img
-										class="project__card-image"
-										src="/assets/images/cards/card_img_losthercat.jpg"
-										alt="Screenshot of a lost cat poster"
-									/>
-									<h2>Lauren Lost her Cat!</h2>
-									<p>Digital lost cat poster optimized for mobile</p>
-								</div>
-							</a>
+							<component-card
+								data-title="Lauren Lost her Cat!"
+								data-href="/pages/projects/develop/laurenlosthercat.html"
+								data-image="/assets/images/cards/card_img_losthercat.jpg"
+								data-alt="Screenshot of a lost cat poster"
+								data-description="Digital lost cat poster optimized for mobile"
+							></component-card>
 						</div>
 					</section>
 					<section>
@@ -135,51 +118,35 @@
 							<p>Created during courses or from tutorials</p>
 						</div>
 						<div class="project__card-container">
-							<a href="/pages/projects/develop/adviceGenerator.html">
-								<div class="project__card">
-									<img
-										class="project__card-image"
-										src="/assets/images/cards/card_img_ageCalc.png"
-										alt="Screenshot of an advice generator"
-									/>
-									<h2>Advice Generator</h2>
-									<p>Fetch a random piece of advice from Advice Slip JSON API</p>
-								</div>
-							</a>
-
-							<a href="/pages/projects/develop/dicegame.html">
-								<div class="project__card">
-									<img
-										class="project__card-image"
-										src="/assets/images/cards/card_img_diceGame.jpg"
-										alt="Screenshot of a digital dice game"
-									/>
-									<h2>100 or Bust Dice Game</h2>
-									<p>Dice game made using JavaScript</p>
-								</div>
-							</a>
-							<a href="/pages/projects/develop/roundraven.html">
-								<div class="project__card">
-									<img
-										class="project__card-image"
-										src="/assets/images/cards/card_img_roundRaven.jpg"
-										alt="Round Raven Logo"
-									/>
-									<h2>Round Raven</h2>
-									<p>A friendly storytelling system</p>
-								</div>
-							</a>
-							<a href="/pages/projects/develop/ageCalc.html">
-								<div class="project__card">
-									<img
-										class="project__card-image"
-										src="/assets/images/cards/card_img_ageCalc.png"
-										alt="Screenshot of an age calculator"
-									/>
-									<h2>Age Calculator</h2>
-									<p>See your age in years, months and days</p>
-								</div>
-							</a>
+							<!-- ADD NEW PROJCET CARDS HERE -->
+							<component-card
+								data-title="Advice Generator"
+								data-href="/pages/projects/develop/adviceGenerator.html"
+								data-image="/assets/images/cards/card_img_adviceGenerator.png"
+								data-alt="Screenshot of an advice generator"
+								data-description="Fetch a random piece of advice from Advice Slip JSON API"
+							></component-card>
+							<component-card
+								data-title="Age Calculator"
+								data-href="/pages/projects/develop/agecalc.html"
+								data-image="/assets/images/cards/card_img_ageCalc.png"
+								data-alt="Screenshot of an age calculator"
+								data-description="See your age in years, months and days"
+							></component-card>
+							<component-card
+								data-title="100 or Bust Dice Game"
+								data-href="/pages/projects/develop/dicegame.html"
+								data-image="/assets/images/cards/card_img_diceGame.jpg"
+								data-alt="Screenshot of a digital dice game"
+								data-description="Dice game made using JavaScript"
+							></component-card>
+							<component-card
+								data-title="Round Raven"
+								data-href="/pages/projects/develop/roundraven.html"
+								data-image="/assets/images/cards/card_img_roundRaven.jpg"
+								data-alt="Screenshot of the splash for page for Round Raven"
+								data-description="A friendly storytelling system"
+							></component-card>
 						</div>
 					</section>
 				</div>
@@ -190,12 +157,13 @@
 			>
 				<span class="footer__text">©LRaney2024</span>
 				<img
-					src="/assets/images/renpennie_logo.svg"
+					src="../assets/images/renpennie_logo.svg"
 					class="footer__logo"
 				/>
 			</footer>
 			<div class="footer_background"></div>
 			<script src="scripts/main.js"></script>
+			<script src="../components/projectCard.js"></script>
 		</body>
 	</div>
 </html>

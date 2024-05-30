@@ -155,20 +155,16 @@ ul {
 }
 
 //DEVELOPMENT PAGE
-.project {
-	&__card-container {
-		grid-column-start: 1;
-		display: grid;
-		gap: 1em;
-		grid-template-columns: 50% 50%;
-		margin-block: $margin-default;
-		align-items: start;
-	}
 
-	&__card {
-		max-width: 65ch;
-	}
+.project__card-container {
+	grid-column-start: 1;
+	display: grid;
+	gap: 1em;
+	grid-template-columns: 50% 50%;
+	margin-block: $margin-default;
+	align-items: start;
 }
+
 //PROJECT PAGE
 .project-grid-container {
 	grid-column-start: 1;
