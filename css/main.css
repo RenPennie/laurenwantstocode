@@ -93,11 +93,17 @@ ul {
   top: -50px;
 }
 
-.page-footer {
-  grid-area: footer;
+.footer-wrapper {
+  grid-row: 4;
+  grid-column: 1/7;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 78% 1fr;
   align-items: center;
+  background-color: #15616d;
+}
+
+.footer {
+  grid-column: 2;
 }
 
 .nav-grid-container {
@@ -231,16 +237,6 @@ ul {
 .project-sidebar a:hover,
 .project-sidebar a:focus {
   color: #d97932;
-}
-
-.footer__logo {
-  height: 18px;
-  padding: 0.5em 0 0.5em 0;
-  justify-self: end;
-}
-.footer__text {
-  font-size: 0.8rem;
-  font-weight: 300;
 }
 
 .footer_background {
