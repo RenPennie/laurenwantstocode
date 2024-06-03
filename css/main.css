@@ -1,3 +1,59 @@
+/** 
+* A modern CSS reset from Kevin Powell.
+*/
+/* makes sizing simpler */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* remove default spacing */
+/* force styling of type through styling, rather than elements */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* dark mode user-agent-styles */
+/* improves punctuation in supported browsers */
+html {
+  /* color-scheme: dark light; */
+  hanging-punctuation: first last;
+}
+
+/* min body height */
+body {
+  min-height: 100svh;
+}
+
+/* responsive images/videos */
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+/* Improved heading in supported browsers */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+/* improve readability with max-width on paragraphs and lists */
+/* prevent orphans in supported browsers */
+p,
+li {
+  max-width: var(--p-max-width, 65ch);
+  text-wrap: pretty;
+}
+
 :root {
   font-family: "Fira Code", monospace;
   font-optical-sizing: auto;
@@ -38,6 +94,7 @@ a {
 a:hover, a:focus {
   color: #08b3c0;
   text-decoration: underline;
+  text-underline-offset: 0.25em;
 }
 a:active {
   color: #08b3c0;
@@ -238,12 +295,12 @@ ul {
   background: linear-gradient(150deg, #630ac1 0%, #d94675 17.17%, #d97932 34.67%, #95d939 51.67%, #19b699 68.67%, #08b3c0 85.17%, #630ac1 100%);
 }
 
-.project__dicegame .header_background, .project__roundraven .header_background {
+.header_background.dev-project {
   background: #d97932;
 }
 
-.project-sidebar a:hover,
-.project-sidebar a:focus {
+.project-sidebar.dev-project a:hover,
+.project-sidebar.dev-project a:focus {
   color: #d97932;
 }
 
@@ -345,6 +402,43 @@ h1 {
   max-width: 250px;
 }
 
+.back-to-list {
+  font-size: 0.65rem;
+  margin-block-end: calc(0.1em + 1.5625vw);
+}
+
+.info-header__education, .info-header__work {
+  display: grid;
+  grid-template-columns: 1.5em 1fr;
+  align-items: center;
+}
+.info-header__education .icon, .info-header__work .icon {
+  height: 1rem;
+}
+
+.resume__experience {
+  display: grid;
+  grid-template-columns: 1.5em 1fr;
+  margin-inline-start: 2em;
+}
+.resume__title {
+  font-size: 0.95em;
+  font-weight: 600;
+  font-style: italic;
+}
+.resume__coanddates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: baseline;
+}
+.resume__coanddates p {
+  font-size: 0.72rem;
+}
+.resume__description {
+  font-size: 0.52rem;
+  margin-block-end: 1rem;
+}
+
 .hidden {
   display: none;
 }
@@ -356,12 +450,6 @@ h1 {
 .page-section-title {
   font-weight: 300;
   font-style: italic;
-}
-
-.page-2column {
-  display: grid;
-  grid-template-columns: 1fr 70%;
-  grid-gap: 2em;
 }
 
 .hide-font {

@@ -1,0 +1,37 @@
+.info-header {
+	&__education,
+	&__work {
+		display: grid;
+		grid-template-columns: 1.5em 1fr;
+		align-items: center;
+
+		.icon {
+			height: 1rem;
+		}
+	}
+}
+
+.resume {
+	&__experience {
+		display: grid;
+		grid-template-columns: 1.5em 1fr;
+		margin-inline-start: 2em;
+	}
+	&__title {
+		font-size: 0.95em;
+		font-weight: 600;
+		font-style: italic;
+	}
+	&__coanddates {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		align-items: baseline;
+		p {
+			font-size: 0.72rem;
+		}
+	}
+	&__description {
+		font-size: 0.52rem;
+		margin-block-end: 1rem;
+	}
+}

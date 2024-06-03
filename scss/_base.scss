@@ -44,6 +44,7 @@ a {
 	&:focus {
 		color: $blue;
 		text-decoration: underline;
+		text-underline-offset: 0.25em;
 	}
 	&:active {
 		color: $blue;
@@ -259,16 +260,11 @@ ul {
 	background: $rainbow;
 }
 
-.project {
-	&__dicegame,
-	&__roundraven {
-		.header_background {
-			background: $orange;
-		}
-	}
+.header_background.dev-project {
+	background: $orange;
 }
 
-.project-sidebar {
+.project-sidebar.dev-project {
 	a:hover,
 	a:focus {
 		color: $orange;
