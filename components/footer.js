@@ -19,6 +19,7 @@ class Footer extends HTMLElement {
 		const img = document.createElement("img");
 		img.setAttribute("class", "footer__logo");
 		img.setAttribute("src", this.getAttribute("data-image"));
+		img.setAttribute("alt", "");
 
 		const background = document.createElement("div");
 		background.setAttribute("class", "footer__background");

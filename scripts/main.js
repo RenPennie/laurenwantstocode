@@ -14,9 +14,11 @@
 let time = document.getElementById("datetime");
 let options = { timeZone: "America/Chicago", timeStyle: "short" };
 
-setInterval(() => {
-	let now = new Date();
-	time.innerHTML = now.toLocaleString("en-us", options);
-}, 1000);
+if (time) {
+	setInterval(() => {
+		let now = new Date();
+		time.textContent = now.toLocaleString("en-us", options);
+	}, 1000);
+}
 
 // Insert date and time into HTML

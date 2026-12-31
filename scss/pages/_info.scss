@@ -1,3 +1,25 @@
+.info-page {
+	.info-grid-container {
+		grid-template-columns: minmax(16rem, 1fr) minmax(0, 2fr);
+	}
+
+	.info-sidebar p,
+	.info-sidebar a,
+	.info-main p {
+		font-size: 1rem;
+	}
+
+	.info-sidebar a {
+		min-width: 44px;
+		min-height: 44px;
+	}
+
+	.info-sidebar .rainbow-link {
+		text-decoration: underline;
+		text-underline-offset: 0.25em;
+	}
+}
+
 .info-header {
 	&__education,
 	&__work {
@@ -16,6 +38,35 @@
 		display: grid;
 		grid-template-columns: 1.5em 1fr;
 		margin-inline-start: 2em;
+	}
+
+	@media screen and (max-width: 768px) {
+		.info-page {
+			grid-template-areas: "header" "content" "backToTop" "footer";
+			grid-template-columns: minmax(0, 1fr);
+
+			.header_background,
+			.footer-wrapper {
+				grid-column: 1;
+			}
+
+			.page-header {
+				grid-template-columns: minmax(0, 1fr) auto;
+			}
+
+			.nav-grid-container {
+				grid-column: 2;
+			}
+
+			.info-grid-container {
+				grid-template-columns: minmax(0, 1fr);
+				grid-template-areas: "sidebar" "main";
+			}
+
+			.info-main {
+				margin-left: 0;
+			}
+		}
 	}
 	&__title {
 		font-size: 0.95em;
