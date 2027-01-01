@@ -38,37 +38,42 @@ class Project extends HTMLElement {
 			.project__card:hover {
 				transform: scale(1.02);
 				img {
-				outline: 1px solid #08b3c0;
+				outline: 1px solid currentColor;
 				}
+			}
+
+			.project__card-image-wrapper {
+				min-width: 0;
 			}
 			
 			a {
-				color: #c8dee0;
+				color: inherit;
 				text-decoration: none;
 				display: flex;
 				align-items: center;
 				width: fit-content;
+				max-width: 100%;
 			}
 
-			a:active {
-				color: #08b3c0;
+			img {
+				max-width: 100%;
+				height: auto;
 			}
 
 			a:hover {
-				color: #08b3c0;
 				text-decoration: underline;
 			}
 
 			h2{
-				font-size: 1.5rem;
+				font-size: var(--font-size-card-title);
 				margin: 0;
 				padding: 0;
 			}
 
 			p {
-				margin-block: 0.25em;
+				margin-block: var(--space-xs);
 				padding: 0;
-				font-size: 0.8rem;
+				font-size: var(--font-size-body);
 			}
         `;
 

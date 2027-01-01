@@ -28,19 +28,18 @@ class Footer extends HTMLElement {
 		const style = document.createElement("style");
 		style.textContent = `
 			.footer {
-                display: grid;
-                grid-template-columns: 1fr 1fr;
+                display: flex;
                 align-items: center;
             }
 
             .footer__logo {
-                height: 18px;
-                padding: 0.5em 0 0.5em 0;
-                justify-self: end;
+                height: var(--icon-size);
+                padding: var(--space-sm) 0;
+                margin-left: auto;
             }
 
             .footer__text {
-                font-size: 0.8rem;
+                font-size: var(--font-size-small);
                 font-weight: 300;
             }
         `;

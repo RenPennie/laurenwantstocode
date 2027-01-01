@@ -11,14 +11,44 @@
 // console.log(computedHeight2);
 // document.getElementById("content").style.height = computedHeight1 - computedHeight2 + "px";
 
+const currentPath = window.location.pathname.replace(/\/index\.html$/, "/");
+
+document.querySelectorAll(".nav-grid-container").forEach((nav) => {
+	const links = Array.from(nav.querySelectorAll("a"));
+	const linkPath = (link) => new URL(link.href).pathname.replace(/\/index\.html$/, "/");
+	const currentLink = links.find((link) => linkPath(link) === currentPath);
+	const sectionLink = links.find((link) => {
+		const section = linkPath(link).match(/^(.*\/)([^/]+)\.html$/);
+		return section && currentPath.startsWith(`${section[1]}projects/${section[2]}/`);
+	});
+
+	links.forEach((link) => {
+		link.parentElement.classList.toggle("active", link === (currentLink || sectionLink));
+		if (link === currentLink) {
+			link.setAttribute("aria-current", "page");
+		} else {
+			link.removeAttribute("aria-current");
+		}
+	});
+});
+
 let time = document.getElementById("datetime");
-let options = { timeZone: "America/Chicago", timeStyle: "short" };
+let options = {
+	timeZone: "America/Chicago",
+	hour: "2-digit",
+	minute: "2-digit",
+	hour12: true,
+	timeZoneName: "short",
+};
 
 if (time) {
-	setInterval(() => {
+	function updateTime() {
 		let now = new Date();
-		time.textContent = now.toLocaleString("en-us", options);
-	}, 1000);
+		time.textContent = now.toLocaleString("en-US", options);
+	}
+
+	updateTime();
+	setInterval(updateTime, 1000);
 }
 
 // Insert date and time into HTML

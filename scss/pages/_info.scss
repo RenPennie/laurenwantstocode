@@ -1,88 +1,81 @@
 .info-page {
-	.info-grid-container {
-		grid-template-columns: minmax(16rem, 1fr) minmax(0, 2fr);
+	.info-sidebar {
+		flex: 0 0 min(100%, max(#{$info-sidebar-min-width}, (100% - #{$space-md}) / 3));
+		min-width: 0;
 	}
 
-	.info-sidebar p,
-	.info-sidebar a,
-	.info-main p {
-		font-size: 1rem;
+	.info-main {
+		min-width: min(100%, #{$info-main-min-width});
 	}
 
 	.info-sidebar a {
-		min-width: 44px;
-		min-height: 44px;
-	}
-
-	.info-sidebar .rainbow-link {
-		text-decoration: underline;
-		text-underline-offset: 0.25em;
+		min-width: $touch-target-min;
+		min-height: $touch-target-min;
 	}
 }
 
 .info-header {
 	&__education,
 	&__work {
-		display: grid;
-		grid-template-columns: 1.5em 1fr;
+		display: flex;
 		align-items: center;
 
 		.icon {
-			height: 1rem;
+			height: $font-body;
+			width: $icon-slot;
+			object-fit: contain;
+			object-position: left;
 		}
 	}
 }
 
 .resume {
 	&__experience {
-		display: grid;
-		grid-template-columns: 1.5em 1fr;
-		margin-inline-start: 2em;
-	}
+		display: flex;
+		margin-inline-start: $space-lg;
 
-	@media screen and (max-width: 768px) {
-		.info-page {
-			grid-template-areas: "header" "content" "backToTop" "footer";
-			grid-template-columns: minmax(0, 1fr);
+		> img {
+			width: $icon-slot;
+			align-self: flex-start;
+		}
 
-			.header_background,
-			.footer-wrapper {
-				grid-column: 1;
-			}
-
-			.page-header {
-				grid-template-columns: minmax(0, 1fr) auto;
-			}
-
-			.nav-grid-container {
-				grid-column: 2;
-			}
-
-			.info-grid-container {
-				grid-template-columns: minmax(0, 1fr);
-				grid-template-areas: "sidebar" "main";
-			}
-
-			.info-main {
-				margin-left: 0;
-			}
+		> div {
+			flex: 1;
+			min-width: 0;
 		}
 	}
+
 	&__title {
-		font-size: 0.95em;
 		font-weight: 600;
 		font-style: italic;
 	}
 	&__coanddates {
-		display: grid;
-		grid-template-columns: 1fr 1fr;
+		display: flex;
 		align-items: baseline;
 		p {
-			font-size: 0.72rem;
+			flex: 1;
+			min-width: 0;
 		}
 	}
+
 	&__description {
-		font-size: 0.52rem;
-		margin-block-end: 1rem;
+		margin-block-end: $margin-default;
+	}
+}
+
+@media screen and (max-width: $breakpoint-mobile) {
+	.info-page {
+		.info-grid-container {
+			flex-direction: column;
+			padding-top: 0;
+		}
+
+		.info-sidebar {
+			flex-basis: auto;
+		}
+
+		.info-main {
+			margin-left: 0;
+		}
 	}
 }

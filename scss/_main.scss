@@ -10,7 +10,7 @@
 }
 
 .page-headline {
-	margin-top: 1em;
+	margin-top: $space-md;
 }
 
 .page-section-title {
@@ -21,44 +21,6 @@
 .hide-font {
 	color: transparent;
 }
-//Link "line" goes rainbow on hover
-.rainbow-link {
-	background-image: $rainbow;
-	background-size: 0% 1px;
-	background-repeat: no-repeat;
-	background-position: left 1.5em;
-	padding-block: 0.15em;
-	transition: background-size 500ms;
-
-	&:hover,
-	&:focus {
-		background-size: 100% 1px;
-		text-decoration: none;
-	}
-}
-
-.rainbow-link-h2 {
-	background-image: $rainbow;
-	background-size: 0% 1px;
-	background-repeat: no-repeat;
-	background-position: left 1.5rem;
-
-	transition: background-size 500ms;
-
-	&:hover,
-	&:focus {
-		background-size: 100% 1px;
-		text-decoration: none;
-	}
-}
-
-.rainbow-breaker {
-	height: 2px;
-	width: 100%;
-	background: $rainbow;
-	margin: 1.75em 0 1em 0;
-}
-
 .bold-text {
 	font-weight: 600;
 }

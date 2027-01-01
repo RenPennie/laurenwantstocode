@@ -1,10 +1,10 @@
 .info-main,
 .project-main {
-	margin-left: 3em;
+	margin-left: $space-xl;
 }
 
 .project-list-link {
-	font-size: 0.65rem;
+	font-size: $font-body;
 	margin-top: $margin-default;
 }
 
@@ -12,30 +12,30 @@
 	margin-top: $margin-default;
 
 	h2 {
-		font-size: 0.75rem;
+		font-size: $font-small;
 	}
 }
 
 .project-image,
 .project-video {
 	width: 100%;
-	max-width: 600px;
+	max-width: $project-media-max-width;
 }
 
 .project-image-wrapper {
 	margin-bottom: $margin-default;
 	h3 {
-		font-size: 0.85em;
+		font-size: $font-body;
 		font-weight: 300;
 	}
 }
 
 .mobile-mock {
 	width: 100%;
-	max-width: 250px;
+	max-width: $mobile-preview-max-width;
 }
 
 .back-to-list {
-	font-size: 0.65rem;
+	font-size: $font-body;
 	margin-block-end: $margin-default;
 }

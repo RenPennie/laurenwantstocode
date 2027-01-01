@@ -1,7 +1,7 @@
 body {
 	font-weight: 300;
 	font-style: normal;
-	color: $text-light;
+	color: #fff;
 }
 
 h1,
@@ -14,21 +14,14 @@ h6 {
 }
 
 p {
-	margin-block: 0.25em;
+	margin-block: $space-xs;
 	padding: 0;
 }
 
 h1 {
 	font-size: $font-h1;
 
-	@media screen and (max-width: 768px) {
+	@media screen and (max-width: $breakpoint-mobile) {
 		margin-top: calc($margin-default * 2);
 	}
-}
-
-.rainbow-text {
-	background: $rainbow;
-	background-clip: text;
-	-webkit-background-clip: text;
-	-webkit-text-fill-color: transparent;
 }
